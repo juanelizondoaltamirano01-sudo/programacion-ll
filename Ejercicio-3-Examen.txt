@@ -1,0 +1,35 @@
+CREATE DATABASE Tienda;
+
+USE Tienda;
+
+CREATE TABLE Categoria (
+    codigo VARCHAR(10) NOT NULL,
+    nombre VARCHAR(50) NOT NULL,
+    PRIMARY KEY (codigo)
+);
+
+CREATE TABLE Producto (
+    codigo VARCHAR(20) NOT NULL,
+    nombre VARCHAR(100) NOT NULL,
+    precio DECIMAL(10,2) NOT NULL,
+    cantidad INT NOT NULL,
+    categoria VARCHAR(10) NULL,
+    PRIMARY KEY (codigo),
+    FOREIGN KEY (categoria) REFERENCES Categoria(codigo)
+);
+
+INSERT INTO Categoria (codigo, nombre) VALUES ('C01', 'Abarrotes');
+INSERT INTO Categoria (codigo, nombre) VALUES ('C02', 'Bebidas');
+
+INSERT INTO Producto (codigo, nombre, precio, cantidad, categoria)
+VALUES ('P001', 'Arroz', 1500.50, 20, 'C01');
+
+INSERT INTO Producto (codigo, nombre, precio, cantidad, categoria)
+VALUES ('P002', 'Frijoles', 1200.00, 15, 'C01');
+
+INSERT INTO Producto (codigo, nombre, precio, cantidad, categoria)
+VALUES ('P003', 'Gaseosa', 900.00, 30, 'C02');
+
+DELETE FROM Producto WHERE codigo = 'P002';
+
+DROP DATABASE Tienda;
