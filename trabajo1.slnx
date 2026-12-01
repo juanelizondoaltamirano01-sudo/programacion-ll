@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Ejercicio_clientes/">
+    <Project Path="../ejercicio_clientes/ejercicio_clientes/ejercicio_clientes.csproj" Id="4ce4bc12-3095-4c3b-96ee-f59376d83de1" />
+  </Folder>
   <Folder Name="/trabajps/">
     <Project Path="Practica_Programada5/Practica_Programada5.csproj" Id="1d3f97cb-e908-44e4-8d5d-6956fe920c10" />
     <Project Path="Tarea_Unidad2_Cssharp/Tarea_Unidad2_Cssharp.csproj" Id="37a1d18e-2046-4c7e-b565-998313259d75" />
